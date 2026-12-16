@@ -11,6 +11,18 @@
 - Servicio de voz para la app del grupo de interfaz (`tts/`).
 - Experimento de línea base con **Tacotron 2** (`cuadernos/Collao_TTS_tacotron2_servidor.ipynb`; sin resultados incluidos en este repositorio).
 
+## Arquitectura (VITS, base de MMS-TTS)
+
+**Inferencia** (lo que usa el modelo entregado: solo texto):
+
+![Esquema de inferencia de VITS](esquema_vits_inferencia.png)
+
+**Entrenamiento** (ajuste fino con texto y audio):
+
+![Esquema de entrenamiento de VITS](esquema_vits_entrenamiento.png)
+
+En entrenamiento el modelo aprende a que lo que predice el texto (prior) coincida con lo que sale del audio real (`z`). En inferencia no hay audio: se parte del texto, se muestrea `z` del prior con algo de ruido y el flujo inverso y HiFi-GAN producen la voz. La velocidad `speaking_rate` es un ajuste de inferencia, no se aprende.
+
 ## Resultados (prueba de 84 frases; WER/CER: menos es mejor)
 | Modelo | Épocas | WER (%) | IC 95 % | CER (%) | MCD |
 |---|---|---|---|---|---|
@@ -51,3 +63,4 @@ Todas las pruebas (también las intermedias: 30 a 300 épocas, repeticiones, tex
 - **Código de entrenamiento:** `ylacombe/finetune-hf-vits` (MIT), usado a través del repositorio `gmezan/speech-to-speech-pipeline` de Gustavo (carpeta `tts/`).
 - **Reconocedor de voz para evaluar:** `facebook/mms-1b-all` (adaptador `quz`).
 - **Código de este repositorio:** MIT (ver `LICENSE`).
+
