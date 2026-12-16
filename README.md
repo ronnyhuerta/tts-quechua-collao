@@ -1,10 +1,12 @@
 # TTS quechua Collao (`quz`): ajuste fino de MMS-TTS
 
 **Autor:** Ronny Michael Huerta Firma (código 20184255)
+
 **Curso:** NLP, Maestría en Informática, PUCP. Proyecto grupal: traductor de voz español–quechua para la comunicación entre médico y paciente.
+
 **Mi parte:** el módulo de **síntesis de voz (TTS) en quechua Collao**: ajustar el modelo de Meta con las grabaciones del grupo, evaluarlo y entregarlo al grupo de interfaz (app «Rimay») como servicio.
 
-**Dónde está lo que no se sube a GitHub:** el modelo entrenado está en un repositorio privado de Hugging Face del grupo (`LosQuechuas/mms-quz-tts`), y los audios de comparación en una carpeta privada de Drive. Ambos se comparten con el profesor y el grupo; ver «Datos y modelo» más abajo.
+**Dónde está lo que no se sube a GitHub:** el modelo entrenado está en un repositorio privado de Hugging Face del grupo (`LosQuechuas/mms-quz-tts`), y los audios de comparación en una carpeta privada de Drive. Ambos se comparten con el profesor y el grupo a pedido; ver «Datos y modelo» más abajo.
 
 ## Qué se hizo
 - Ajuste fino de `facebook/mms-tts-quz` (VITS) con grabaciones del grupo, en el servidor de la universidad.
@@ -77,5 +79,4 @@ Todas las pruebas (también las intermedias: 30 a 300 épocas, repeticiones, tex
 - **Código de entrenamiento:** `ylacombe/finetune-hf-vits` (MIT), usado a través del repositorio `gmezan/speech-to-speech-pipeline` de Gustavo (carpeta `tts/`).
 - **Reconocedor de voz para evaluar:** `facebook/mms-1b-all` (adaptador `quz`).
 - **Código de este repositorio:** MIT (ver `LICENSE`).
-
 
