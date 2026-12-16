@@ -42,6 +42,7 @@ Todas las pruebas (también las intermedias: 30 a 300 épocas, repeticiones, tex
 - El reconocedor también falla con las grabaciones originales (WER 46.0): es una referencia, no un límite.
 - Solo 13 de las 84 frases de prueba son de la voz B02.
 - Falta la evaluación con hablantes nativos y la revisión de los textos del corpus.
+- Experimento de línea base con **Tacotron 2** (`cuadernos/Collao_TTS_tacotron2_servidor.ipynb`), entrenado solo con el conjunto de dos voces (284 audios). Dio errores muy altos y un audio ininteligible, probablemente por la poca cantidad de datos, así que no se incluye en las tablas de resultados.
 
 ## Contenido del repositorio
 | Carpeta | Qué tiene |
