@@ -3,6 +3,7 @@
 `comparacion_escuchando.html` pone, para cada una de las 84 frases de prueba, la grabación original y el audio de cada modelo
 (Meta base, 284 audios 200 ép., 979 audios 200 ép., B02 200 ép.), con el WER de esa frase y lo que el reconocedor de Meta
 entendió. Sirve para pasar de la métrica en número a una escucha real.
+![Vista de la comparación escuchando](vista_comparacion.png)
 
 ## El archivo no está en este repositorio
 
