@@ -1,0 +1,9 @@
+*.safetensors
+*.bin
+*.pt
+*.pkl
+*.wav
+*.mp3
+*.flac
+.env
+*token*
