@@ -1,0 +1,20 @@
+grupo,prueba,epocas,wer_pct,cer_pct,mcd
+Referencias,Grabación original (test de 84 frases),,46.0,10.3,
+Referencias,"Meta base, sin ajustar (velocidad 1.0)",,36.7,6.4,114.3
+Dos voces (235 audios de entrenamiento),"284 audios, texto original (modelo anterior, Colab)",30,50.1,10.3,111.9
+Dos voces (235 audios de entrenamiento),"284 audios, texto original (servidor)",100,45.1,9.2,
+Dos voces (235 audios de entrenamiento),"284 audios, texto original (servidor)",200,47.5,9.0,112.1
+Dos voces (235 audios de entrenamiento),"284 audios, texto corregido",30,54.9,11.9,112.5
+"Una voz limpia (B02, 169 audios)","B02, corrida 1",30,45.7,8.5,111.7
+"Una voz limpia (B02, 169 audios)","B02, corrida 1",60,41.8,7.7,
+"Una voz limpia (B02, 169 audios)","B02, repetición",60,45.1,8.4,
+"Una voz limpia (B02, 169 audios)",B02,100,42.1,7.6,111.7
+"Una voz limpia (B02, 169 audios)",B02,150,41.8,8.1,
+"Una voz limpia (B02, 169 audios)","B02, corrida 1",200,36.7,7.2,112.1
+"Una voz limpia (B02, 169 audios)","B02, repetición 1",200,36.4,6.6,112.2
+"Una voz limpia (B02, 169 audios)","B02, repetición 2",200,38.2,7.5,112.0
+"Una voz limpia (B02, 169 audios)","B02, promedio de 3 corridas (modelo entregado)",200,37.1,7.1,112.1
+"Una voz limpia (B02, 169 audios)",B02,300,38.8,7.1,
+Corpus completo y otra voz,"979 audios, 3 voces",100,69.0,15.4,101.3
+Corpus completo y otra voz,"979 audios, 3 voces",200,66.0,14.6,101.7
+Corpus completo y otra voz,"B03, una voz (540 audios)",30,70.4,16.2,102.9
