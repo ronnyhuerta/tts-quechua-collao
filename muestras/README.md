@@ -7,15 +7,15 @@ entendió. Sirve para pasar de la métrica en número a una escucha real.
 ## El archivo no está en este repositorio
 
 Contiene las grabaciones de los hablantes y las voces sintetizadas a partir de ellas. Los hablantes dieron su consentimiento
-para que las usen solo el grupo y el profesor, no para publicarlas. Por eso el repositorio es público pero **sin audios**.
+para que las usen el grupo y el profesor, no para ser publicas aún. Por eso el repositorio es público pero **sin audios**.
 
 ## Cómo acceder
 
 El archivo está en una carpeta privada de Drive con acceso restringido:
 
-**Enlace:** *[(pegar aquí el enlace de la carpeta de Drive)](https://drive.google.com/drive/folders/1YBfcr9rXFck_kGbxgbqq9-1qx1PgDSXM)*
+**Enlace:** [Carpeta de Drive con la comparación de audios (acceso restringido)](https://drive.google.com/drive/folders/1YBfcr9rXFck_kGbxgbqq9-1qx1PgDSXM)*
 
-1. Abrir el enlace y, si pide permiso, pulsar **Solicitar acceso** (se aprueba por el autor).
+1. Abrir el enlace. Si pide permiso, pulsar **Solicitar acceso**; lo aprueban los miembros del grupo.
 2. Descargar `comparacion_escuchando.html`. Drive no lo muestra como página.
 3. Abrirlo en el navegador (Chrome o Edge). Cada fila es una frase y cada columna un modelo.
 
