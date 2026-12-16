@@ -1,6 +1,6 @@
 """Factory for the Rimay worker with the real Quechua TTS and mocks for the rest.
 
-    RIMAY_MODELS=build_tts:build RIMAY_TTS_MODEL=/path/to/vits-quz-284-30ep-v085 \
+    RIMAY_TTS_MODEL=LosQuechuas/mms-quz-tts \
     RIMAY_WORKER_TOKEN=secret uv run uvicorn rimay.worker:create_worker --factory --host 0.0.0.0 --port 9000
 
 (run it from a folder that has tts_quz.py and this file on PYTHONPATH, with torch + transformers installed)
